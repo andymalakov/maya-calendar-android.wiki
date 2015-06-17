@@ -1,5 +1,6 @@
 # About #
-**Mayan Calendar** is a free Android app that displays current date (or any date in Gregorian calendar) in [Mayan "Long Count" calendar](http://en.wikipedia.org/wiki/Mesoamerican_Long_Count_calendar). This app can convert any date in Gregorian Calendar into Long Count calendar and back. See app screenshots [here](http://code.google.com/p/maya-calendar-android/wiki/Screenshots).
+**Mayan Calendar** is a free Android app that displays current date (or any date in Gregorian calendar) in [Mayan "Long Count" calendar](http://en.wikipedia.org/wiki/Mesoamerican_Long_Count_calendar). This app can convert any date in Gregorian Calendar into Long Count calendar and back. See app screenshots [here
+ScreenShots.md].
 
 ![http://maya-calendar-android.googlecode.com/files/MayaCalendar.jpg](http://maya-calendar-android.googlecode.com/files/MayaCalendar.jpg)
 
