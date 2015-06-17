@@ -1,0 +1,24 @@
+# Main screen #
+![http://maya-calendar-android.googlecode.com/files/MayaCalendar.jpg](http://maya-calendar-android.googlecode.com/files/MayaCalendar.jpg)
+
+---
+
+
+# Main screen #
+### With alternative long count glyphs ###
+![http://maya-calendar-android.googlecode.com/files/MayaCalendar2.jpg](http://maya-calendar-android.googlecode.com/files/MayaCalendar2.jpg)
+
+
+---
+
+
+# Glyph zoom-in #
+![http://maya-calendar-android.googlecode.com/files/MayaCalendar3.jpg](http://maya-calendar-android.googlecode.com/files/MayaCalendar3.jpg)
+
+---
+
+
+# Correlation date selection dialog #
+!http://maya-calendar-android.googlecode.com/files/MayaCalendar4.jpg](http://maya-calendar-android.googlecode.com/files/MayaCalendar4.jpg)
+
+---
