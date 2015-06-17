@@ -9,7 +9,7 @@
 
 ## Download ##
 
-Install the latest version of Mayan Calendar app from [here](http://maya-calendar-android.googlecode.com/files/MayaCalendarApp-0.2.apk).
+Install the latest version of Mayan Calendar app from [here](https://github.com/andymalakov/maya-calendar-android/blob/master/MayaCalendarApp.apk).
 
 
 ## Links: ##
