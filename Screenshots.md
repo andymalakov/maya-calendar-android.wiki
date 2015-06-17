@@ -1,5 +1,5 @@
 # Main screen #
-![http://maya-calendar-android.googlecode.com/files/MayaCalendar.jpg](http://maya-calendar-android.googlecode.com/files/MayaCalendar.jpg)
+![](https://github.com/andymalakov/maya-calendar-android/wiki/MayaCalendar.jpg)
 
 ---
 
